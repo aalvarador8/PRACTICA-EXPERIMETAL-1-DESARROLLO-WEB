@@ -2,8 +2,7 @@ Formulario de Registro e Inicio de Sesión
 
 Este es un proyecto educativo dividido en tres sesiones de aprendizaje, donde se desarrolla un sistema de registro funcional utilizando tecnologías web estándar (HTML5, CSS3 y JavaScript).
 
-
-Características
+🚀 Características
 
 Estructura Semántica: Uso de HTML5 para una mejor accesibilidad.
 
@@ -13,8 +12,7 @@ Validaciones en Tiempo Real: Control de errores mediante JavaScript (correo elec
 
 Sistema de Notificaciones: Alertas visuales y mensajes en pantalla para el usuario.
 
-
-Estructura del Proyecto
+📂 Estructura del Proyecto
 
 El proyecto consta de tres archivos principales que deben estar en el mismo directorio:
 
@@ -24,8 +22,7 @@ style.css: Define la apariencia visual, colores y el diseño flexible (Flexbox).
 
 script.js: Maneja la validación de los datos y el comportamiento del formulario.
 
-
-Instalación y Ejecución
+🛠️ Instalación y Ejecución
 
 No se requieren dependencias externas ni servidores complejos para ejecutar este proyecto. Sigue estos pasos:
 
@@ -41,8 +38,7 @@ Ingresa un correo electrónico con formato incorrecto.
 
 Prueba con una contraseña de menos de 8 caracteres.
 
-
-Reglas de Validación
+📝 Reglas de Validación
 
 El script de validación aplica las siguientes reglas:
 
@@ -52,11 +48,11 @@ Correo: Debe tener un formato válido (ejemplo@dominio.com).
 
 Contraseña: Debe tener una longitud mínima de 8 caracteres.
 
-
-Sesiones de Desarrollo
+👨‍💻 Sesiones de Desarrollo
 
 Sesión 1: Creación de la estructura HTML5 y formulario básico.
 
 Sesión 2: Aplicación de estilos CSS y centrado con Flexbox.
 
 Sesión 3: Implementación de lógica de validación con JavaScript y manejo de eventos.
+
